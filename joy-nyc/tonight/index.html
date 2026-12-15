@@ -1,0 +1,129 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><meta name='robots' content='noindex, nofollow'><meta name='theme-color' content='#f6d21f'><meta property='og:type' content='website'><meta property='og:title' content='Playbill: Tonight'><meta property='og:description' content='Joy and Julia. New York City, December 14 and 15.'><meta property='og:image' content='https://jgschaumburg.github.io/playbill/cover.png'><title>Playbill: Tonight</title><style>
+.concept p { margin: 0 0 14px; font-size: 22px; line-height: 1.45; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #efe9dc; color: #1a1a1a;
+       font-family: Georgia, 'Times New Roman', serif; font-size: 20px; line-height: 1.4; }
+a { color: inherit; }
+.bill { max-width: 620px; margin: 0 auto; background: #fffdf7; min-height: 100vh;
+        box-shadow: 0 0 40px rgba(0,0,0,.12); }
+.sans { font-family: Futura, 'Avenir Next', 'Helvetica Neue', Helvetica, sans-serif; }
+.mast { background: #f6d21f; color: #111; padding: 26px 24px 18px; font-weight: 700;
+        font-size: 56px; letter-spacing: .06em; line-height: 1; }
+.venue { padding: 18px 24px 0; font-size: 19px; letter-spacing: .22em; text-transform: uppercase; }
+.cover { padding: 8px 24px 34px; text-align: center; border-bottom: 2px solid var(--c); }
+.art { color: var(--c); width: 240px; max-width: 70%; margin: 26px auto 12px; }
+.art svg { width: 100%; height: auto; display: block; }
+h1 { font-family: 'Bodoni 72', Didot, 'Playfair Display', Georgia, serif; font-weight: 700;
+     font-size: 54px; line-height: 1.02; margin: 8px 0 10px; color: var(--c); }
+.kind { font-style: italic; font-size: 23px; margin: 0; }
+.dates { font-size: 19px; letter-spacing: .08em; margin-top: 20px; text-transform: uppercase; }
+.inside { padding: 30px 24px 40px; }
+h2 { font-size: 20px; letter-spacing: .2em; text-transform: uppercase; color: var(--c);
+     border-bottom: 2px solid var(--c); padding-bottom: 6px; margin: 34px 0 16px; }
+h2:first-child { margin-top: 0; }
+.who { display: grid; grid-template-columns: auto 1fr; column-gap: 20px; row-gap: 4px; margin: 0; }
+.who dt { font-style: italic; }
+.who dd { margin: 0; font-weight: 700; }
+.scene { display: grid; grid-template-columns: 74px 1fr; column-gap: 12px; margin-bottom: 24px; }
+.time { font-weight: 700; color: var(--c); padding-top: 27px; font-size: 20px; }
+.block { font-size: 19px; letter-spacing: .16em; text-transform: uppercase; color: var(--c); }
+.name { font-weight: 700; font-size: 25px; line-height: 1.15; margin: 2px 0 4px; }
+.story { font-style: italic; color: var(--c); margin-top: 4px; }
+.rule { font-style: italic; border: 2px solid var(--c); padding: 14px 16px; margin-top: 34px; }
+.number { text-align: center; margin-top: 40px; }
+.number p { margin: 6px 0 0; }
+.staff { height: 58px; margin-top: 26px;
+         background: repeating-linear-gradient(to bottom, #333 0, #333 1.5px, transparent 1.5px, transparent 14px);
+         background-size: 100% 58px; background-repeat: no-repeat; }
+.back { display: block; text-align: center; margin-top: 40px; font-size: 19px;
+        letter-spacing: .12em; text-transform: uppercase; }
+.intro { text-align: center; font-style: italic; font-size: 23px; padding: 6px 24px 0; margin: 14px 0 0; }
+.cards { padding: 24px; display: grid; gap: 18px; }
+.card { display: grid; grid-template-columns: 92px 1fr; column-gap: 16px; align-items: center;
+        text-decoration: none; border: 2px solid var(--c); padding: 16px; background: #fff; }
+.card .art { width: 92px; max-width: none; margin: 0; }
+.card h3 { font-family: 'Bodoni 72', Didot, 'Playfair Display', Georgia, serif; color: var(--c);
+           font-size: 31px; line-height: 1.05; margin: 0 0 4px; }
+.card .kind { font-size: 19px; }
+.card p.blurb { margin: 6px 0 0; font-size: 19px; }
+
+.photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; margin: 8px 0 10px; }
+.facts, .travel { margin-top: 6px; }
+.travel { font-weight: 700; }
+.links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.links a { display: inline-block; padding: 10px 0; font-size: 19px; letter-spacing: .08em; text-transform: uppercase; color: var(--c); }
+.cta { display: block; margin: 24px 24px 0; padding: 20px; text-align: center; text-decoration: none;
+       background: #111; color: #f6d21f; font-size: 22px; font-weight: 700; letter-spacing: .1em;
+       text-transform: uppercase; }
+.sub { padding: 0 24px; margin: 34px 0 0; font-size: 20px; letter-spacing: .2em; text-transform: uppercase; }
+.credits { padding: 0 24px 40px; font-size: 19px; }
+.credits h2 { color: #1a1a1a; border-color: #1a1a1a; }
+.credits li { margin-bottom: 6px; }
+.pad { padding: 0 24px; }
+.opt { display: block; border: 2px solid #c9c2b2; background: #fff; padding: 16px; margin-bottom: 16px;
+       cursor: pointer; position: relative; }
+.opt input { position: absolute; opacity: 0; }
+.opt.on { border: 4px solid var(--c); padding: 14px; background: #fffbe6; }
+.opt .pick { display: inline-block; margin-top: 12px; padding: 8px 14px; border: 2px solid var(--c);
+             color: var(--c); font-size: 19px; letter-spacing: .1em; text-transform: uppercase; }
+.opt.on .pick { background: var(--c); color: #fff; }
+.opt .art { width: 120px; margin: 4px 0 8px; }
+.opt:focus-within { outline: 3px solid #f6d21f; outline-offset: 2px; }
+#bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: #111; color: #fff;
+       display: flex; justify-content: space-between; align-items: center; gap: 12px;
+       padding: 14px 20px calc(14px + env(safe-area-inset-bottom)); font-size: 19px; }
+#bar a { color: #f6d21f; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.hasbar { padding-bottom: 80px; }
+#bill { border-top: 2px solid #1a1a1a; margin-top: 10px; padding-top: 24px; }
+#title { width: 100%; font: inherit; font-size: 22px; padding: 12px; border: 2px solid #1a1a1a; background: #fff; }
+label.t { display: block; margin: 0 0 8px; }
+.send { display: block; width: 100%; margin-top: 24px; padding: 20px; border: 0; cursor: pointer;
+        background: #111; color: #f6d21f; font-size: 22px; font-weight: 700; letter-spacing: .1em;
+        text-transform: uppercase; }
+#sent { margin-top: 12px; font-style: italic; min-height: 1.4em; }
+.leg { margin: -10px 0 20px 86px; }
+.leg a { display: inline-block; padding: 10px 0; font-size: 19px; color: var(--c); }
+</style></head><body style='--c:#5a4a78'><div class='bill'>
+    <div class='mast sans'>PLAYBILL</div>
+    <div class='cover'>
+      <div class='venue sans' style='padding-left:0;padding-right:0'>New York City</div>
+      <div class='art'><svg viewBox="0 0 300 190" aria-hidden="true">
+      <path d="M175 20 A75 75 0 1 0 175 170 A95 95 0 0 1 175 20 Z" fill="currentColor"/>
+      <g fill="currentColor">
+        <circle cx="225" cy="50" r="5"/><circle cx="250" cy="105" r="4"/>
+        <circle cx="215" cy="140" r="3"/>
+      </g></svg></div>
+      <h1>Joy and Julia</h1>
+      <p class='kind'>Act One: Tonight</p>
+      <div class='dates sans'>Monday, December 14, 2026</div>
+    </div>
+    <div class='inside'>
+      <h2 class='sans'>The Program</h2>
+      <div class='scene'><div class='time sans'>6:30</div><div><div class='block sans'>Dinner</div><div class='name'>Dinner before the show</div><div class='where'>Around the corner from Lincoln Center.</div><div class='facts'>The Smith, 1900 Broadway. </div><div class='links'><a class='sans' href='https://www.google.com/maps/search/?api=1&query=The+Smith+Lincoln+Square%2C+1900+Broadway%2C+New+York%2C+NY' target='_blank' rel='noopener'>Map</a></div></div></div><div class='scene'><div class='time sans'>8:00</div><div><div class='block sans'>The show</div><div class='name'>Lin-Manuel Miranda, The Composer Series</div><img class='photo' loading='lazy' src='../img/beaumont.jpg' alt='Vivian Beaumont Theater, Lincoln Center'><div class='where'>We listen for one trick to steal tomorrow.</div><div class='facts'>Vivian Beaumont Theater, Lincoln Center. </div><div class='links'><a class='sans' href='https://www.google.com/maps/search/?api=1&query=Vivian+Beaumont+Theater%2C+New+York%2C+NY' target='_blank' rel='noopener'>Map</a></div></div></div><h2 class='sans'>After the show: a drink</h2><div class='opt' style='cursor:default'><div class='name'>Jazz at the Rum House</div><img class='photo' loading='lazy' src='../img/edison.jpg' alt='The Rum House, 228 West 47th Street'><div class='where'>A dark little piano bar in the Hotel Edison with live jazz every night.</div><div class='facts'>The Rum House, 228 West 47th Street. Listed open until 1am.</div><div class='travel'>About 15 minutes by subway from the theater, then 5 on foot to our hotel</div><div class='links'><a class='sans' href='https://www.google.com/maps/search/?api=1&query=The+Rum+House%2C+228+W+47th+St%2C+New+York%2C+NY' target='_blank' rel='noopener'>Map</a><a class='sans' href='https://www.edisonhotelnyc.com/dining/rumhouse/' target='_blank' rel='noopener'>Details</a></div><div class='story'>Story: The best night you ever had by accident.</div><div class='links'><a class='sans' href='https://www.google.com/maps/dir/?api=1&origin=Vivian+Beaumont+Theater%2C+New+York%2C+NY&destination=The+Rum+House%2C+228+W+47th+St%2C+New+York%2C+NY&travelmode=transit' target='_blank' rel='noopener'>Directions from the theater</a></div></div><div class='opt' style='cursor:default'><div class='name'>The bar with no sign</div><div class='art'><svg viewBox="0 0 300 190" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+        <path d="M30 180 V110 a120 120 0 0 1 240 0 V180"/>
+        <path d="M65 180 V115 a85 85 0 0 1 170 0 V180"/>
+        <path d="M100 180 V120 a50 50 0 0 1 100 0 V180"/>
+        <path d="M10 180 H290"/>
+      </g></svg></div><div class='where'>Up a brownstone stoop on Restaurant Row. It is where the casts go after their shows.</div><div class='facts'>Bar Centrale, 324 West 46th Street. Listed open until midnight on Mondays. It wants a reservation, so we call first.</div><div class='travel'>About 25 minutes on foot from the theater, then 6 to our hotel</div><div class='links'><a class='sans' href='https://www.google.com/maps/search/?api=1&query=Bar+Centrale%2C+324+W+46th+St%2C+New+York%2C+NY' target='_blank' rel='noopener'>Map</a><a class='sans' href='https://www.timeout.com/newyork/bars/bar-centrale' target='_blank' rel='noopener'>Details</a></div><div class='story'>Story: A door you almost did not open.</div><div class='links'><a class='sans' href='https://www.google.com/maps/dir/?api=1&origin=Vivian+Beaumont+Theater%2C+New+York%2C+NY&destination=Bar+Centrale%2C+324+W+46th+St%2C+New+York%2C+NY&travelmode=transit' target='_blank' rel='noopener'>Directions from the theater</a></div></div><h2 class='sans'>After the show: a song</h2><div class='opt' style='cursor:default'><div class='name'>Karaoke with a live band</div><div class='art'><svg viewBox="0 0 300 190" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round">
+        <path d="M60 180 V70"/><path d="M105 180 V40"/><path d="M150 180 V15"/>
+        <path d="M195 180 V40"/><path d="M240 180 V70"/>
+        <path d="M20 180 H280"/>
+      </g>
+      <g fill="currentColor">
+        <circle cx="60" cy="58" r="12"/><circle cx="105" cy="28" r="12"/>
+        <circle cx="195" cy="28" r="12"/><circle cx="240" cy="58" r="12"/>
+      </g>
+      <path d="M150 15 l-16 -2 16 -10 16 10 z" fill="currentColor"/></svg></div><div class='where'>A real band behind us. You pick my song, I pick yours.</div><div class='facts'>Haswell Green's, 240 West 52nd Street. Mondays from 9:30pm. We call to check it is on before we walk over.</div><div class='travel'>About 13 minutes by subway from the theater, then 5 on foot to our hotel</div><div class='links'><a class='sans' href='https://www.google.com/maps/search/?api=1&query=Haswell+Green%27s%2C+240+W+52nd+St%2C+New+York%2C+NY' target='_blank' rel='noopener'>Map</a><a class='sans' href='https://theinfatuation.com/new-york/reviews/haswell-greens' target='_blank' rel='noopener'>Details</a></div><div class='story'>Story: The song you would sing if nobody knew you.</div><div class='links'><a class='sans' href='https://www.google.com/maps/dir/?api=1&origin=Vivian+Beaumont+Theater%2C+New+York%2C+NY&destination=Haswell+Green%27s%2C+240+W+52nd+St%2C+New+York%2C+NY&travelmode=transit' target='_blank' rel='noopener'>Directions from the theater</a></div></div><div class='opt' style='cursor:default'><div class='name'>Show tunes around a basement piano</div><img class='photo' loading='lazy' src='../img/maries.jpg' alt='Marie's Crisis, 59 Grove Street'><div class='where'>Everyone in the room sings, and everyone knows the words. Open late.</div><div class='facts'>Marie's Crisis, 59 Grove Street. </div><div class='travel'>About 20 minutes by subway from the theater, and 15 back to our hotel</div><div class='links'><a class='sans' href='https://www.google.com/maps/search/?api=1&query=Marie%27s+Crisis+Cafe%2C+59+Grove+St%2C+New+York%2C+NY' target='_blank' rel='noopener'>Map</a><a class='sans' href='https://www.timeout.com/newyork/bars/maries-crisis-cafe' target='_blank' rel='noopener'>Details</a></div><div class='story'>Story: The first musical you knew by heart.</div><div class='links'><a class='sans' href='https://www.google.com/maps/dir/?api=1&origin=Vivian+Beaumont+Theater%2C+New+York%2C+NY&destination=Marie%27s+Crisis+Cafe%2C+59+Grove+St%2C+New+York%2C+NY&travelmode=transit' target='_blank' rel='noopener'>Directions from the theater</a></div></div><h2 class='sans'>Or straight home</h2><div class='opt' style='cursor:default'><div class='name'>Pajamas</div><div class='art'><svg viewBox="0 0 300 190" aria-hidden="true">
+      <path d="M175 20 A75 75 0 1 0 175 170 A95 95 0 0 1 175 20 Z" fill="currentColor"/>
+      <g fill="currentColor">
+        <circle cx="225" cy="50" r="5"/><circle cx="250" cy="105" r="4"/>
+        <circle cx="215" cy="140" r="3"/>
+      </g></svg></div><div class='where'>Back to the hotel. We pick tomorrow's playbill from bed.</div><div class='travel'>About 12 minutes by subway from the theater</div><div class='story'>Story: What you were humming on the way out.</div></div>
+      <div class='rule'>House rules: tell one true story at each stop. Record a minute at the sound stops. Anything can be skipped for a nap.</div>
+      <a class='back sans' href='../index.html'>On to Act Two</a>
+    </div>
+    <div class='credits'><h2 class='sans'>Photos</h2><ul><li>Lin-Manuel Miranda, The Composer Series: <a href='https://commons.wikimedia.org/wiki/File:My_Fair_Lady_at_the_Lincoln_Center_Theatre_(48047493287).jpg' target='_blank' rel='noopener'>Ajay Suresh from New York, NY, USA</a>, CC BY 2.0, via Wikimedia Commons</li><li>Jazz at the Rum House: <a href='https://commons.wikimedia.org/wiki/File:1933HotelEdison2046.jpg' target='_blank' rel='noopener'>Samuel Herman Gottscho</a>, CC0, via Wikimedia Commons</li><li>Show tunes around a basement piano: <a href='https://commons.wikimedia.org/wiki/File:Marie%27s_Crisis_2023_jeh.jpg' target='_blank' rel='noopener'>Jim.henderson</a>, CC BY-SA 4.0, via Wikimedia Commons</li></ul></div></div></body></html>
